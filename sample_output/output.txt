@@ -1,0 +1,16 @@
+==================================================
+🤖 Welcome to the Rule-Based AI Chatbot
+Type 'bye', 'exit', or 'quit' to end the chat.
+==================================================
+
+You: hello
+Bot: Hello! How can I help you today?
+
+You: what is ai
+Bot: AI stands for Artificial Intelligence.
+
+You: time
+Bot: Current Time: 10:30:45 AM
+
+You: bye
+Bot: Goodbye! Have a great day!
