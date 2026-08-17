@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>AI Chatbot | Rule-Based Assistant</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}"
+    >
+
+</head>
+
+
+<body>
+
+    <!-- Background Decoration -->
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+
+    <!-- Navigation -->
+
+    <nav class="navbar">
+
+        <div class="brand">
+
+            <div class="brand-icon">
+                🤖
+            </div>
+
+            <div>
+                <h2>RuleBot</h2>
+                <span>AI Assistant</span>
+            </div>
+
+        </div>
+
+
+        <div class="nav-links">
+
+            <a href="/" class="active">
+                Chat
+            </a>
+
+            <a href="/about">
+                About
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Main Container -->
+
+    <main class="main-container">
+
+
+        <!-- Hero Section -->
+
+        <section class="hero-section">
+
+            <div class="status-badge">
+
+                <span class="status-dot"></span>
+
+                AI Assistant Online
+
+            </div>
+
+
+            <h1>
+                Your Smart
+                <span>Rule-Based</span>
+                Assistant
+            </h1>
+
+
+            <p>
+                Ask questions, explore AI concepts, check the time,
+                or simply start a conversation.
+            </p>
+
+        </section>
+
+
+
+        <!-- Chat Application -->
+
+        <section class="chat-wrapper">
+
+
+            <!-- Chat Header -->
+
+            <div class="chat-header">
+
+                <div class="bot-profile">
+
+                    <div class="bot-avatar">
+                        🤖
+                    </div>
+
+                    <div>
+
+                        <h3>RuleBot</h3>
+
+                        <p>
+                            <span class="online-dot"></span>
+                            Online & Ready
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="header-actions">
+
+                    <button
+                        id="clearChat"
+                        title="Clear conversation"
+                    >
+                        ↻
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Chat Messages -->
+
+            <div
+                class="chat-messages"
+                id="chatMessages"
+            >
+
+                <div class="message bot-message">
+
+                    <div class="message-avatar">
+                        🤖
+                    </div>
+
+                    <div class="message-content">
+
+                        <span class="message-name">
+                            RuleBot
+                        </span>
+
+                        <div class="message-bubble">
+
+                            Hello! 👋
+
+                            <br><br>
+
+                            I'm your Rule-Based AI Assistant.
+                            Ask me anything from my available topics.
+
+                            <div class="welcome-suggestions">
+
+                                <button
+                                    class="suggestion-btn"
+                                    data-message="What is AI?"
+                                >
+                                    🤖 What is AI?
+                                </button>
+
+                                <button
+                                    class="suggestion-btn"
+                                    data-message="What is Machine Learning?"
+                                >
+                                    🧠 Machine Learning
+                                </button>
+
+                                <button
+                                    class="suggestion-btn"
+                                    data-message="What is the time?"
+                                >
+                                    ⏰ Current Time
+                                </button>
+
+                                <button
+                                    class="suggestion-btn"
+                                    data-message="Help"
+                                >
+                                    💡 Help
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Typing Indicator -->
+
+            <div
+                class="typing-indicator"
+                id="typingIndicator"
+            >
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+                <small>RuleBot is thinking...</small>
+
+            </div>
+
+
+
+            <!-- Chat Input -->
+
+            <div class="chat-input-area">
+
+                <form id="chatForm">
+
+                    <div class="input-wrapper">
+
+                        <span class="input-icon">
+                            ✨
+                        </span>
+
+                        <input
+                            type="text"
+                            id="userInput"
+                            placeholder="Type your message..."
+                            autocomplete="off"
+                        >
+
+                        <button
+                            type="submit"
+                            id="sendButton"
+                        >
+                            <span>➤</span>
+                        </button>
+
+                    </div>
+
+                </form>
+
+
+                <p class="input-hint">
+                    Press Enter to send your message
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Quick Features -->
+
+        <section class="features-section">
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+                    🧠
+                </div>
+
+                <div>
+
+                    <h3>Rule-Based Intelligence</h3>
+
+                    <p>
+                        Uses predefined rules and decision-making logic.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+                    ⚡
+                </div>
+
+                <div>
+
+                    <h3>Instant Responses</h3>
+
+                    <p>
+                        Get quick responses to supported questions.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+                    💬
+                </div>
+
+                <div>
+
+                    <h3>Simple Conversation</h3>
+
+                    <p>
+                        Interact with the chatbot through an easy interface.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 RuleBot · Rule-Based AI Chatbot
+        </p>
+
+        <p>
+            Built with Python & Flask
+        </p>
+
+    </footer>
+
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>
